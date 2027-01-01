@@ -318,10 +318,10 @@ section{padding:64px 0}
 .contact .sec-label{color:var(--gold)}
 .contact .sec-label::before{background:var(--gold)}
 .contact .sec-head h2{color:var(--white)}
-.contact .sec-head .sub{color:#BBA987}
+.contact .sec-head .sub{color:#E6D9BE}
 .contact-grid{display:grid;gap:36px}
 @media(min-width:840px){.contact-grid{grid-template-columns:1fr 1.1fr;gap:60px}}
-.contact-info p{font-size:.9rem;color:#D8CBB2}
+.contact-info p{font-size:.9rem;color:#EADDC3}
 .contact-info .org{margin-top:20px;font-size:.85rem;line-height:2}
 .contact-info .org strong{color:var(--white)}
 .sns{display:flex;gap:12px;margin-top:22px}
@@ -332,8 +332,9 @@ section{padding:64px 0}
 }
 .sns a:hover{border-color:var(--gold);color:var(--gold)}
 form{display:grid;gap:16px}
-.field label{display:block;font-size:.8rem;font-weight:700;letter-spacing:.08em;margin-bottom:6px;color:#D8CBB2}
-.field label .req{color:var(--gold);margin-left:6px;font-size:.7rem}
+.field label{display:block;font-size:.85rem;font-weight:700;letter-spacing:.08em;margin-bottom:6px;color:#F2E7CE}
+.field label .req{display:inline-block;background:var(--honey);color:#3A2A1C;margin-left:8px;font-size:.68rem;font-weight:700;padding:2px 9px;border-radius:999px;letter-spacing:.12em;vertical-align:1px}
+.form-note{font-size:.8rem;line-height:1.9;color:#E6D9BE;border:1px dashed #8A7554;border-radius:8px;padding:10px 14px;margin:-2px 0 2px}
 .field input,.field textarea{
   width:100%;background:#241B12;border:1px solid #55452F;border-radius:8px;
   padding:12px 14px;color:var(--ground);font-size:.95rem;font-family:inherit;
@@ -678,6 +679,7 @@ body::after{
           <label for="f-msg">お問い合わせ内容<span class="req">必須</span></label>
           <textarea id="f-msg" name="message" rows="5" required></textarea>
         </div>
+        <p class="form-note">※このフォームはデザインサンプルです。現在は送信機能が付いていません(公開時にフォーム機能を設定するか、メールでのご連絡に差し替えます)。</p>
         <button class="btn" type="submit">送信する</button>
       </form>
     </div>
